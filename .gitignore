@@ -1,2 +1,47 @@
-node_modules/
+# Node modules
+/node_modules/
+
+# Build output
+
+/build/
+
+# Environment files (contain secrets and local config)
 .env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# TypeScript cache files
+*.tsbuildinfo
+
+# React Native or related
+.expo/
+
+# Coverage directory used by testing tools
+/coverage/
+
+# Temporary directories or files
+/.temp
+/*.tmp
+
+# Misc
+*.log
